@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Tonye Edward
+**Senior Full-Stack, Debugging Specialist & Automation Engineer**
 
-<!--
-**edTonye/edTonye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+7+ years building reliable web & Web3 systems — from dApp development to CI/CD automation and production debugging.
 
-Here are some ideas to get you started:
+**🛠️ Core Skills**
+`React` `Next.js` `TypeScript` `Python` `Solidity` `Hardhat` `Ethers.js` `Docker` `GitHub Actions` `AWS`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**📂 Featured Projects**
+- 🔗 [defi-dashboard](https://github.com/your-username/defi-dashboard) — Web3 dashboard & wallet integration
+- 🔧 [smartcontract-bugfix-demo](https://github.com/your-username/smartcontract-bugfix-demo) — debugging case study
+- ⚙️ [ci-cd-hardhat-automation](https://github.com/your-username/ci-cd-hardhat-automation) — automated deployment pipeline
+
+**📫 Contact**
+Upwork: https://www.upwork.com/freelancers/~01b6fde40640aff47c 
+LinkedIn: https://www.linkedin.com/in/your-linkedin
