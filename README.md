@@ -13,4 +13,4 @@
 
 **📫 Contact**
 Upwork: https://www.upwork.com/freelancers/~01b6fde40640aff47c 
-LinkedIn: https://www.linkedin.com/in/your-linkedin
+LinkedIn: https://www.linkedin.com/in/tonye-amiesimaka-008586185
