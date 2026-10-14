@@ -1,16 +1,46 @@
-# 👋 Hi, I'm Tonye Edward
-**Senior Full-Stack, Debugging Specialist & Automation Engineer**
+# Tonye Edward
 
-7+ years building reliable web & Web3 systems — from dApp development to CI/CD automation and production debugging.
+Python and Solidity developer focused on tooling, automation, and
+static analysis for Web3 teams.
 
-**🛠️ Core Skills**
-`React` `Next.js` `TypeScript` `Python` `Solidity` `Hardhat` `Ethers.js` `Docker` `GitHub Actions` `AWS`
+## Featured projects
 
-**📂 Featured Projects**
-- 🔗 [defi-dashboard](https://github.com/your-username/defi-dashboard) — Web3 dashboard & wallet integration
-- 🔧 [smartcontract-bugfix-demo](https://github.com/your-username/smartcontract-bugfix-demo) — debugging case study
-- ⚙️ [ci-cd-hardhat-automation](https://github.com/your-username/ci-cd-hardhat-automation) — automated deployment pipeline
+### [solidity-guard](https://github.com/edTonye/solidity-guard)
+A Python CLI that scans Solidity smart contracts for four security
+patterns: reentrancy, `tx.origin` misuse, unchecked low-level calls,
+and pre-0.8 pragmas. AST-based analysis via `solc`, 34 automated
+tests, Docker image, GitHub Actions CI.
 
-**📫 Contact**
-Upwork: https://www.upwork.com/freelancers/~01b6fde40640aff47c 
-LinkedIn: https://www.linkedin.com/in/tonye-amiesimaka-008586185
+`Python` · `Solidity` · `AST` · `CLI` · `Testing` · `Docker` · `CI`
+
+### [ci-cd-hardhat-automation](https://github.com/edTonye/ci-cd-hardhat-automation)
+A reference implementation of smart-contract CI/CD: install, compile,
+test, and smoke-deploy on every push. Pinned dependencies, `npm ci`,
+ethers v6, four contract tests, green CI.
+
+`Solidity` · `Hardhat` · `GitHub Actions` · `CI/CD` · `ethers v6`
+
+## What I work on
+
+- **Python tooling** — CLIs, automation scripts, static analysis,
+  integrations. Tests, docs, and CI included.
+- **Solidity and Hardhat** — contract debugging, deployment pipelines,
+  CI/CD for smart-contract teams.
+- **Debugging** — reproduce the problem first, fix the root cause,
+  add a regression test so it doesn't come back.
+
+## Currently building
+
+`chain-event-watch` — a Python tool that watches EVM contract events,
+applies configurable alert rules, and records notifications and
+monitoring state.
+
+## Contact
+
+- Upwork: [Tonye E.](https://www.upwork.com/freelancers/~01b6fde40640aff47c)
+- GitHub: [@edTonye](https://github.com/edTonye)
+
+---
+
+*All featured repositories include tests, CI, and honest documentation
+of their limitations.*
